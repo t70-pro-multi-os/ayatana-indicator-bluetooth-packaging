@@ -1,0 +1,5 @@
+ayatana-indicator-bluetooth (0.8.0-1) UNRELEASED; urgency=medium
+
+  * Initial upload to Debian. (Closes: #973046).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Tue, 27 Oct 2020 15:40:42 +0100

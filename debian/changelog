@@ -1,4 +1,12 @@
-ayatana-indicator-bluetooth (0.8.0-1) unstable; urgency=medium
+ayatana-indicator-bluetooth (0.8.1-1) unstable; urgency=medium
+
+  * New upstream release:
+    - Fix flawed license headers in src/*.vala (being a mix of GPL-3
+      and LGPL license text fragments).
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 30 Oct 2020 15:03:28 +0100
+
+ayatana-indicator-bluetooth (0.8.0-1) REJECTED; urgency=medium
 
   * Initial upload to Debian. (Closes: #973046).
 

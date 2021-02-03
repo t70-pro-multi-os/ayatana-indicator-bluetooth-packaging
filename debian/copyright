@@ -54,7 +54,8 @@ License: GPL-3
 Comment:
  Assuming same license as found in COPYING file.
 
-Files: CMakeLists.txt
+Files: AUTHORS
+ CMakeLists.txt
  ChangeLog
  Jenkinsfile
  MERGE-REVIEW
@@ -71,7 +72,7 @@ Files: CMakeLists.txt
  src/CMakeLists.txt
  tests/manual
  vapi/config.vapi
- vapi/url-dispatcher.vapi
+ vapi/lomiri-url-dispatcher.vapi
 Copyright: 2013, Canonical Ltd.
 License: GPL-3
 Comment:

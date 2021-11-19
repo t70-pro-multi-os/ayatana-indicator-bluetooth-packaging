@@ -22,6 +22,9 @@ override_dh_auto_configure:
 override_dh_missing:
 	dh_missing --fail-missing
 
+override_dh_installchangelogs:
+	dh_installchangelogs NEWS
+
 # For live test logs:
 #override_dh_auto_test:
 #	ARGS=-V dh_auto_test

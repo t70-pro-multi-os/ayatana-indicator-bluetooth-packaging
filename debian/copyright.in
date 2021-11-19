@@ -11,6 +11,7 @@ Files: po/aa.po
  po/ar.po
  po/as.po
  po/ast.po
+ po/ayatana-indicator-bluetooth.pot
  po/az.po
  po/be.po
  po/bem.po
@@ -28,6 +29,7 @@ Files: po/aa.po
  po/cv.po
  po/cy.po
  po/da.po
+ po/de.po
  po/el.po
  po/en_AU.po
  po/en_CA.po
@@ -49,20 +51,22 @@ Files: po/aa.po
  po/gv.po
  po/he.po
  po/hi.po
+ po/hr.po
  po/ht.po
  po/hu.po
  po/hy.po
  po/ia.po
  po/id.po
  po/is.po
+ po/it.po
  po/ja.po
  po/ka.po
  po/kk.po
  po/kl.po
  po/km.po
+ po/kmr.po
  po/kn.po
  po/ko.po
- po/ku.po
  po/kw.po
  po/ky.po
  po/la.po
@@ -80,7 +84,7 @@ Files: po/aa.po
  po/nb_NO.po
  po/ne.po
  po/nl.po
- po/nn.po
+ po/nn_NO.po
  po/ny.po
  po/oc.po
  po/os.po
@@ -91,7 +95,9 @@ Files: po/aa.po
  po/ro.po
  po/ru.po
  po/sa.po
+ po/sc.po
  po/sd.po
+ po/sdh.po
  po/se.po
  po/shn.po
  po/si.po
@@ -99,6 +105,7 @@ Files: po/aa.po
  po/sl.po
  po/sq.po
  po/sr.po
+ po/sv.po
  po/sw.po
  po/szl.po
  po/ta.po
@@ -114,25 +121,24 @@ Files: po/aa.po
  po/vi.po
  po/wae.po
  po/wo.po
- po/zh_Hans.po
- po/zh_Hant.po
- po/zh_Hant_HK.po
+ po/zh_LATN@pinyin.po
 Copyright: YEAR THE PACKAGE'S COPYRIGHT HOLDER
-License: GENERATED FILE
+License: UNKNOWN
  FIXME
 
-Files: CMakeLists.txt
+Files: AUTHORS
+ CMakeLists.txt
  ChangeLog
+ INSTALL.md
  Jenkinsfile
- MERGE-REVIEW
+ cmake/COPYING-CMAKE-SCRIPTS
  data/CMakeLists.txt
  data/ayatana-indicator-bluetooth.desktop.in
  data/ayatana-indicator-bluetooth.service.in
  data/org.ayatana.indicator.bluetooth
  data/org.ayatana.indicator.bluetooth.gschema.xml.in
- debian/ayatana-indicator-bluetooth.links
- debian/changelog
  debian/control
+ debian/files
  debian/rules
  debian/source/format
  debian/upstream
@@ -144,39 +150,54 @@ Files: CMakeLists.txt
  src/CMakeLists.txt
  tests/manual
  vapi/config.vapi
- vapi/url-dispatcher.vapi
 Copyright: NONE
+License: UNKNOWN
+ FIXME
+
+Files: po/csb.po
+ po/dv.po
+ po/fur.po
+ po/it_CARES.po
+ po/mk.po
+ po/ta_LK.po
+ po/tt.po
+ po/vec.po
+ po/zh_CN.po
+ po/zh_HK.po
+ po/zh_TW.po
+Copyright: 2020, THE PACKAGE'S COPYRIGHT HOLDER
 License: UNKNOWN
  FIXME
 
 Files: config.h.in
  src/bluetooth.vala
  src/bluez.vala
- src/desktop.vala
  src/device.vala
  src/killswitch.vala
  src/main.vala
- src/phone.vala
  src/profile.vala
  src/service.vala
 Copyright: 2013, Canonical Ltd.
-License: GPL (v3)
+License: GNU General Public License, Version 3
  FIXME
 
-Files: po/ayatana-indicator-bluetooth.pot
- po/de.po
- po/hr.po
- po/it.po
- po/sc.po
- po/sv.po
-Copyright: YEAR THE PACKAGE'S COPYRIGHT HOLDER
-License: UNKNOWN
+Files: cmake/FindVala.cmake
+ cmake/UseVala.cmake
+Copyright: PÅemysl Janouch 2011
+License: BSD 2-clause "Simplified" License
+ FIXME
+
+Files: src/desktop.vala
+ src/phone.vala
+Copyright: 2013, Canonical Ltd.
+  2021, Robert Tari
+License: GNU General Public License, Version 3
  FIXME
 
 Files: update-po.sh
  update-pot.sh
 Copyright: 2017, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
-License: GPL (v3)
+License: GNU General Public License, Version 3
  FIXME
 
 Files: cmake/FindGObjectIntrospection.cmake
@@ -197,34 +218,28 @@ Copyright: 2013, Rosetta Contributors and Canonical Ltd 2013
 License: UNKNOWN
  FIXME
 
-Files: cmake/FindVala.cmake
-Copyright: PÅemysl Janouch 2011
-License: BSD (2 clause)
- FIXME
-
-Files: cmake/UseVala.cmake
-Copyright: PÅemysl Janouch 2011
-License: BSD (2 clause) GENERATED FILE
- FIXME
-
-Files: cmake/COPYING-CMAKE-SCRIPTS
-Copyright: NONE
-License: BSD (3 clause)
- FIXME
-
-Files: debian/copyright
-Copyright: -format/1.0/
-  2012, Canonical Ltd.
-License: GPL (v3)
- FIXME
-
 Files: COPYING
 Copyright: 2007, Free Software Foundation, Inc. <http:fsf.org/>
 License: UNKNOWN
  FIXME
 
+Files: debian/copyright
+Copyright: -format/1.0/
+License: UNKNOWN
+ FIXME
+
 Files: vapi/rfkill.vapi
 Copyright: Michael 'Mickey' Lauer <mickey@vanille-media.de>
+License: UNKNOWN
+ FIXME
+
+Files: README.md
+Copyright: See COPYING and AUTHORS file in this project. /
+License: UNKNOWN
+ FIXME
+
+Files: debian/changelog
+Copyright: attributions.
 License: UNKNOWN
  FIXME
 

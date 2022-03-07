@@ -1,3 +1,18 @@
+ayatana-indicator-bluetooth (22.2.0-1ubports1) focal; urgency=medium
+
+  * Merge version 22.2.0-1 from Debian unstable. Remaining changes:
+    - Add lomiri-system-settings as a possible candidate for ubuntu-system-settings
+  * debian/ubports.source_location: update for 22.2.0
+  * debian/control: update Vcs metadata to point to UBports
+
+ -- Ratchanan Srirattanamet <ratchanan@ubports.com>  Thu, 03 Mar 2022 18:45:34 +0000
+
+ayatana-indicator-bluetooth (22.2.0-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 18 Feb 2022 16:30:53 +0100
+
 ayatana-indicator-bluetooth (0.9.0-1) unstable; urgency=medium
 
   * New upstream release.

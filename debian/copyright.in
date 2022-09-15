@@ -175,23 +175,25 @@ Files: config.h.in
  src/device.vala
  src/killswitch.vala
  src/main.vala
- src/profile.vala
  src/service.vala
 Copyright: 2013, Canonical Ltd.
 License: GNU General Public License, Version 3
  FIXME
 
-Files: cmake/FindVala.cmake
- cmake/UseVala.cmake
-Copyright: PÅemysl Janouch 2011
-License: BSD 2-clause "Simplified" License
- FIXME
-
 Files: src/desktop.vala
  src/phone.vala
+ src/profile.vala
 Copyright: 2013, Canonical Ltd.
   2021, Robert Tari
+  2021-2022, Robert Tari
+  2022, Robert Tari
 License: GNU General Public License, Version 3
+ FIXME
+
+Files: cmake/FindVala.cmake
+ cmake/UseVala.cmake
+Copyright: Přemysl Janouch 2011
+License: BSD 2-clause "Simplified" License
  FIXME
 
 Files: update-po.sh

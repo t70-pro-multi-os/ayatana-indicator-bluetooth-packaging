@@ -1,8 +1,13 @@
-ayatana-indicator-bluetooth (22.9.0-1) UNRELEASED; urgency=medium
+ayatana-indicator-bluetooth (22.9.0-1) unstable; urgency=medium
 
   * New upstream release.
+  * debian/control:
+    + Bump Standards-Version: to 4.6.1. No changes needed.
+  * debian/copyright:
+    + Update auto-generated copyright.in file.
+    + Update copyright attributions.
 
- -- Mike Gabriel <sunweaver@debian.org>  Thu, 15 Sep 2022 19:01:59 +0200
+ -- Mike Gabriel <sunweaver@debian.org>  Thu, 15 Sep 2022 19:02:42 +0200
 
 ayatana-indicator-bluetooth (22.2.0-1) unstable; urgency=medium
 

@@ -1,3 +1,9 @@
+ayatana-indicator-bluetooth (22.9.0-1ubports1) focal; urgency=medium
+
+  * Merge version 22.9.0-1 from Debian unstable.
+
+ -- Guido Berhoerster <guido+ubports@berhoerster.name>  Fri, 16 Sep 2022 10:48:07 +0200
+
 ayatana-indicator-bluetooth (22.9.0-1) unstable; urgency=medium
 
   * New upstream release.

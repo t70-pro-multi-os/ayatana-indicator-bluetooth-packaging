@@ -7,12 +7,12 @@ Uploaders:
  Debian UBports Team <team+ubports@tracker.debian.org>,
 Build-Depends: debhelper-compat (= 13),
                cmake,
-               cmake-extras (>= 0.10),
+               cmake-extras,
                intltool,
                libayatana-common-dev (>= 0.9.3),
-               libglib2.0-dev (>= 2.32.0),
+               libglib2.0-dev,
                systemd [linux-any],
-               valac (>= 0.20),
+               valac,
 Standards-Version: 4.6.1
 Rules-Requires-Root: no
 Homepage: https://github.com/AyatanaIndicators/ayatana-indicator-bluetooth
@@ -23,14 +23,12 @@ Package: ayatana-indicator-bluetooth
 Architecture: any
 Depends: ${misc:Depends},
          ${shlibs:Depends},
-         bluez (>= 5),
+         bluez,
          unity-control-center | mate-control-center | gnome-control-center | ubuntu-system-settings,
          blueman | blueman-manager | ubuntu-system-settings | gnome-bluetooth,
          ayatana-indicator-common,
-Replaces: gnome-bluetooth (<< 3.6.1-0ubuntu2),
-          indicator-bluetooth,
-Breaks: gnome-bluetooth (<< 3.6.1-0ubuntu2),
-        indicator-bluetooth,
+Replaces: indicator-bluetooth,
+Breaks: indicator-bluetooth,
 Description: Ayatana Indicator for managing Bluetooth devices
  This Ayatana Indicator exposes bluetooth functionality via the system
  indicator API and provides fast user controls for Bluetooth devices.

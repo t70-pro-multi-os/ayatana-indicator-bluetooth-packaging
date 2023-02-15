@@ -19,7 +19,7 @@ Files: src/desktop.vala
 Copyright: 2013, Canonical Ltd.
  2021, Robert Tari <robert@tari.in>
  2021-2022, Robert Tari <robert@tari.in>
- 2022, Robert Tari <robert@tari.in>
+ 2022-2023, Robert Tari <robert@tari.in>
 License: GPL-3
 
 Files: vapi/rfkill.vapi
@@ -89,7 +89,7 @@ Comment:
 
 Files: debian/*
 Copyright: 2013, Canonical Ltd.
-  2020-2022, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+  2020-2023, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 License: GPL-3 or BSD-2-clause or BSD-3-clause
 
 License: GPL-3

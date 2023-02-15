@@ -1,3 +1,10 @@
+ayatana-indicator-bluetooth (22.9.0-1ubports2) focal; urgency=medium
+
+  * Add 0001-fix-bluetooth-icon.patch from upstream in order to fix the missing
+    icon if bluetooth is disabled (#2).
+
+ -- Guido Berhoerster <guido+gitlab.com@berhoerster.name>  Wed, 15 Feb 2023 14:20:39 +0100
+
 ayatana-indicator-bluetooth (22.9.0-1ubports1) focal; urgency=medium
 
   * Merge version 22.9.0-1 from Debian unstable.

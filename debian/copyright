@@ -73,13 +73,12 @@ Files: .build.yml
  data/ayatana-indicator-bluetooth.desktop.in
  data/ayatana-indicator-bluetooth.service.in
  data/org.ayatana.indicator.bluetooth
- data/org.ayatana.indicator.bluetooth.gschema.xml.in
+ data/org.ayatana.indicator.bluetooth.gschema.xml
  po/CMakeLists.txt
  po/LINGUAS
  po/POTFILES.in
  po/POTFILES.skip
  src/CMakeLists.txt
- tests/manual
  vapi/config.vapi
 Copyright: 2013, Canonical Ltd.
 License: GPL-3

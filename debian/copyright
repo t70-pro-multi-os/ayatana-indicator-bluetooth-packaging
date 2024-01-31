@@ -89,7 +89,7 @@ Comment:
 
 Files: debian/*
 Copyright: 2013, Canonical Ltd.
-  2020-2023, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+  2020-2024, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 License: GPL-3 or BSD-2-clause or BSD-3-clause
 
 License: GPL-3

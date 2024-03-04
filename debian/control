@@ -11,7 +11,7 @@ Build-Depends: debhelper-compat (= 13),
                intltool,
                libayatana-common-dev (>= 0.9.3),
                libglib2.0-dev (>= 2.32.0),
-               systemd [linux-any],
+               systemd-dev [linux-any],
                valac (>= 0.20),
 Standards-Version: 4.6.2
 Rules-Requires-Root: no

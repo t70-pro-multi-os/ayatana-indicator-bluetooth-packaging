@@ -19,7 +19,7 @@ Files: src/desktop.vala
 Copyright: 2013, Canonical Ltd.
  2021, Robert Tari <robert@tari.in>
  2021-2022, Robert Tari <robert@tari.in>
- 2022, Robert Tari <robert@tari.in>
+ 2022-2023, Robert Tari <robert@tari.in>
 License: GPL-3
 
 Files: vapi/rfkill.vapi
@@ -73,13 +73,12 @@ Files: .build.yml
  data/ayatana-indicator-bluetooth.desktop.in
  data/ayatana-indicator-bluetooth.service.in
  data/org.ayatana.indicator.bluetooth
- data/org.ayatana.indicator.bluetooth.gschema.xml.in
+ data/org.ayatana.indicator.bluetooth.gschema.xml
  po/CMakeLists.txt
  po/LINGUAS
  po/POTFILES.in
  po/POTFILES.skip
  src/CMakeLists.txt
- tests/manual
  vapi/config.vapi
 Copyright: 2013, Canonical Ltd.
 License: GPL-3
@@ -89,7 +88,7 @@ Comment:
 
 Files: debian/*
 Copyright: 2013, Canonical Ltd.
-  2020-2022, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+  2020-2024, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 License: GPL-3 or BSD-2-clause or BSD-3-clause
 
 License: GPL-3

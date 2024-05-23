@@ -11,9 +11,9 @@ Build-Depends: debhelper-compat (= 12),
                intltool,
                libayatana-common-dev (>= 0.9.3),
                libglib2.0-dev (>= 2.32.0),
-               systemd [linux-any],
+               systemd-dev [linux-any],
                valac (>= 0.20),
-Standards-Version: 4.6.1
+Standards-Version: 4.7.0
 Rules-Requires-Root: no
 Homepage: https://github.com/AyatanaIndicators/ayatana-indicator-bluetooth
 Vcs-Git: https://gitlab.com/ubports/core/packaging/ayatana-indicators/ayatana-indicator-bluetooth.git
@@ -24,8 +24,8 @@ Architecture: any
 Depends: ${misc:Depends},
          ${shlibs:Depends},
          bluez (>= 5),
-         unity-control-center | mate-control-center | gnome-control-center | ubuntu-system-settings | lomiri-system-settings,
-         blueman | blueman-manager | ubuntu-system-settings | gnome-bluetooth | lomiri-system-settings,
+         unity-control-center | mate-control-center | gnome-control-center | lomiri-system-settings,
+         blueman | blueman-manager | lomiri-system-settings | gnome-bluetooth,
          ayatana-indicator-common,
 Replaces: gnome-bluetooth (<< 3.6.1-0ubuntu2),
           indicator-bluetooth,

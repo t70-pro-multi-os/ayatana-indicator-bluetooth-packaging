@@ -1,3 +1,13 @@
+ayatana-indicator-bluetooth (24.5.0-2) unstable; urgency=medium
+
+  * debian/control:
+    + Move to S: <desktop>-(control-center|system-settings) and bluetooth
+      manager packages. On Lomiri (and probably) other environments, this
+      pulls in too many dependencies that should be pulled in via the desktop
+      environment itself, instead.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 24 Jan 2025 10:33:24 +0100
+
 ayatana-indicator-bluetooth (24.5.0-1ubports1) noble; urgency=medium
 
   * Merge version 24.5.0-1 from Debian unstable.

@@ -1,10 +1,10 @@
-ayatana-indicator-bluetooth (24.5.0-3) UNRELEASED; urgency=medium
+ayatana-indicator-bluetooth (24.5.0-3) unstable; urgency=medium
 
   * debian/patches:
     + Add 0001_Add-desktop-greeter-profile.patch. Show BT indicator also in
       Lomiri Greeter.
 
- -- Mike Gabriel <sunweaver@debian.org>  Thu, 15 May 2025 09:47:40 +0200
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 06 Jun 2025 15:39:42 +0200
 
 ayatana-indicator-bluetooth (24.5.0-2) unstable; urgency=medium
 

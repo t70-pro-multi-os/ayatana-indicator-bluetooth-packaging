@@ -15,7 +15,7 @@ Files: AUTHORS
  data/ayatana-indicator-bluetooth.desktop.in
  data/ayatana-indicator-bluetooth.service.in
  data/org.ayatana.indicator.bluetooth
- data/org.ayatana.indicator.bluetooth.gschema.xml.in
+ data/org.ayatana.indicator.bluetooth.gschema.xml
  debian/control
  debian/files
  debian/rules
@@ -89,6 +89,7 @@ Files: AUTHORS
  po/kmr.po
  po/kn.po
  po/ko.po
+ po/ku.po
  po/kw.po
  po/ky.po
  po/la.po
@@ -145,7 +146,7 @@ Files: AUTHORS
  po/wo.po
  po/zh_LATN@pinyin.po
  src/CMakeLists.txt
- tests/manual
+ src/agent.vala
  vapi/config.vapi
 Copyright: NONE
 License: UNKNOWN
@@ -172,7 +173,6 @@ Files: config.h.in
  src/device.vala
  src/killswitch.vala
  src/main.vala
- src/service.vala
 Copyright: 2013, Canonical Ltd.
 License: GPL-3
  FIXME
@@ -180,10 +180,12 @@ License: GPL-3
 Files: src/desktop.vala
  src/phone.vala
  src/profile.vala
+ src/service.vala
 Copyright: 2013, Canonical Ltd.
   2021, Robert Tari
-  2021-2022, Robert Tari
+  2021-2023, Robert Tari
   2022-2023, Robert Tari
+  2025, Robert Tari
 License: GPL-3
  FIXME
 
@@ -196,6 +198,12 @@ License: BSD-2-clause
 Files: update-po.sh
  update-pot.sh
 Copyright: 2017, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+License: GPL-3
+ FIXME
+
+Files: src/desktop_greeter.vala
+ src/phone_greeter.vala
+Copyright: 2025, Robert Tari <robert@tari.in>
 License: GPL-3
  FIXME
 
@@ -224,7 +232,7 @@ Copyright: 2010, Pino Toscano, <pino@kde.org>
   2013, Canonical Ltd.
   2017, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
   NO-YEAR, Michael 'Mickey' Lauer <mickey@vanille-media.de>
-License: BSD-2-clause and/or BSD-3-clause and/or BSD-3-clause and/or GPL-3 and/or LGPL-2
+License: BSD-2-clause and/or BSD-3-clause and/or GPL-3 and/or LGPL-2
  FIXME
 
 Files: COPYING
@@ -243,7 +251,8 @@ License: UNKNOWN
  FIXME
 
 Files: debian/changelog
-Copyright: attributions.
+Copyright: attribution for debian/.
+  attributions.
 License: UNKNOWN
  FIXME
 

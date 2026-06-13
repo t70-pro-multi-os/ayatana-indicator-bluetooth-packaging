@@ -10,6 +10,7 @@ Build-Depends: debhelper-compat (= 12),
                intltool,
                libayatana-common-dev (>= 0.9.3),
                libglib2.0-dev (>= 2.32.0),
+               libnotify-dev,
                systemd-dev [linux-any],
                valac (>= 0.20),
 Standards-Version: 4.7.4

@@ -1,3 +1,9 @@
+ayatana-indicator-bluetooth (26.6.1-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sat, 13 Jun 2026 22:52:01 +0200
+
 ayatana-indicator-bluetooth (24.5.0-3) unstable; urgency=medium
 
   * debian/patches:

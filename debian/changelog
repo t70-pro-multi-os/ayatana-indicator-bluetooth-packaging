@@ -1,3 +1,11 @@
+ayatana-indicator-bluetooth (26.6.1-1ubports1) UNRELEASED; urgency=medium
+
+  * debian/control: bump debhelper compat level to v13
+  * debian/copyright.in: drop from UBports packaging repository
+  * debian/control: set Maintainer for UBports packaging repository
+
+ -- Grzegorz Szymaszek <gszymaszek@short.pl>  Sun, 14 Jun 2026 18:45:10 +0200
+
 ayatana-indicator-bluetooth (26.6.1-1) unstable; urgency=medium
 
   * New upstream release.

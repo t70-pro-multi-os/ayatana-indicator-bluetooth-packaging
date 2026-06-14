@@ -1,3 +1,43 @@
+ayatana-indicator-bluetooth (26.6.1-1ubports1) UNRELEASED; urgency=medium
+
+  * debian/control: bump debhelper compat level to v13
+  * debian/copyright.in: drop from UBports packaging repository
+  * debian/control: set Maintainer for UBports packaging repository
+
+ -- Grzegorz Szymaszek <gszymaszek@short.pl>  Sun, 14 Jun 2026 18:45:10 +0200
+
+ayatana-indicator-bluetooth (26.6.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/patches:
+    + Drop 0001_Add-desktop-greeter-profile.patch. Applied upstream.
+  * debian/control:
+    + Drop Priority: field. Bump Standards-Version: to 4.7.4.
+    + Add B-D: libnotify-dev.
+  * debian/copyright:
+    + Update copyright attributions.
+    + Update auto-generated copyright.in file.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Sat, 13 Jun 2026 22:53:42 +0200
+
+ayatana-indicator-bluetooth (24.5.0-3) unstable; urgency=medium
+
+  * debian/patches:
+    + Add 0001_Add-desktop-greeter-profile.patch. Show BT indicator also in
+      Lomiri Greeter.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 06 Jun 2025 15:39:42 +0200
+
+ayatana-indicator-bluetooth (24.5.0-2) unstable; urgency=medium
+
+  * debian/control:
+    + Move to S: <desktop>-(control-center|system-settings) and bluetooth
+      manager packages. On Lomiri (and probably) other environments, this
+      pulls in too many dependencies that should be pulled in via the desktop
+      environment itself, instead.
+
+ -- Mike Gabriel <sunweaver@debian.org>  Fri, 24 Jan 2025 10:33:24 +0100
+
 ayatana-indicator-bluetooth (24.5.0-1ubports1) noble; urgency=medium
 
   * Merge version 24.5.0-1 from Debian unstable.

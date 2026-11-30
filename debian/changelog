@@ -1,3 +1,20 @@
+ayatana-indicator-bluetooth (26.6.1-1ubports1+t70pro1) unstable; urgency=medium
+
+  * d/patches/2001: export the pairing agent on the system bus without its
+    well-known name, so BlueZ can reach it (it was registered but never
+    exported, and devices could only be authorized while System Settings
+    was open).
+  * d/patches/2002: trust bonded devices and authorize them without a
+    prompt, as Android lets bonded devices connect.
+  * d/patches/2003: phone menu lists the paired devices with a switch each
+    to connect or disconnect, and their battery charge; connecting no longer
+    blocks the service.
+  * d/patches/2004: Korean for the pairing and authorization prompts.
+  * d/patches/2005: when Bluetooth turns on, connect the audio device used
+    last (new recent-devices setting).
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 11:22:04 +0900
+
 ayatana-indicator-bluetooth (26.6.1-1ubports1) UNRELEASED; urgency=medium
 
   * debian/control: bump debhelper compat level to v13

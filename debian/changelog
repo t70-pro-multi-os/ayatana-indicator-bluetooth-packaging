@@ -1,3 +1,11 @@
+ayatana-indicator-bluetooth (26.6.1-1ubports1+t70pro2) unstable; urgency=medium
+
+  * d/patches/2006: the phone menu's paired devices get a "Forget" button;
+    a first tap arms it for 4 s ("Tap again to forget"), a second unpairs
+    the device (org.bluez.Adapter1.RemoveDevice). Not on the lock screen.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 19:35:46 +0900
+
 ayatana-indicator-bluetooth (26.6.1-1ubports1+t70pro1) unstable; urgency=medium
 
   * d/patches/2001: export the pairing agent on the system bus without its
